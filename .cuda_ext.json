@@ -1,0 +1,12 @@
+{
+  "build": [
+    {
+      "torch_command": "pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124",
+      "cuda_image": "nvidia/cuda:12.4.1-devel-ubuntu22.04"
+    },
+    {
+      "torch_command": "pip install torch==2.13.0+cu130 --index-url https://download.pytorch.org/whl/cu130",
+      "cuda_image": "nvidia/cuda:13.0.3-devel-ubuntu22.04"
+    }
+  ]
+}
